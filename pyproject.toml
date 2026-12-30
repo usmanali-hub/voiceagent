@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceagent"
+version = "0.1.0"
+description = "Call agent with transcript scoring: dialogue state machine over simulated transcripts with confirmation gate and human handoff rules, labelled synthetic dataset scored against a naive keyword baseline, WER for ASR transcripts, standard library only"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["voiceagent"]
